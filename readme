@@ -1,0 +1,5 @@
+cd rocketchat-compose
+docker compose -f compose.database.yml -f compose.yml up -d
+
+cd ai-bot-upvd
+rc-apps deploy --url [URL] -u [USER] -p [PASSWORD]

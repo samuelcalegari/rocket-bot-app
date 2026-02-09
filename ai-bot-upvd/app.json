@@ -1,0 +1,18 @@
+{
+    "id": "134984cf-10dc-45b2-9866-4ca64e01e167",
+    "version": "0.0.1",
+    "requiredApiVersion": "^1.44.0",
+    "iconFile": "icon.png",
+    "author": {
+        "name": "Samuel Calegari",
+        "homepage": "https://www.univ-perp.fr",
+        "support": "https://www.univ-perp.fr"
+    },
+    "name": "ai-bot-upvd",
+    "nameSlug": "ai-bot-upvd",
+    "classFile": "AiBotUpvdApp.ts",
+    "description": "ai-bot-upvd",
+    "implements": [
+        "IPostMessageSent"
+    ]
+}
